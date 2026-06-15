@@ -13,7 +13,7 @@ import Checkout from "./pages/Checkout";
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/FoodOrder_React">
       <Routes>
         <Route
           path="/"
